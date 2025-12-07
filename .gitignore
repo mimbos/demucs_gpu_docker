@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Outputs
+input/
+output/
+separated/
+logs/
+
+# Docker
+*.log
