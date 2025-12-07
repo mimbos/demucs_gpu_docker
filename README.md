@@ -143,6 +143,6 @@ README.md
 
 ## Credits
 
-- Demucs by Facebook Research: https://github.com/facebookresearch/demucs](https://github.com/adefossez/demucs
+- Demucs by Facebook Research: https://github.com/adefossez/demucs
 
 ````
