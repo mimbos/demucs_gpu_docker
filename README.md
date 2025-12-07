@@ -36,8 +36,8 @@ New-Item -ItemType Directory -Force output | Out-Null
 docker run --rm --gpus all \
   -v "$PWD/input:/workspace/input" \
   -v "$PWD/output:/workspace/output" \
-  mertokbay/demucs-gpu:latest \
-  python -m demucs -n htdemucs -d cuda -o output "input/your_song.mp3"
+  mimbos/demucs-gpu:latest \
+  python -m demucs -n htdemucs -d cuda -o output "input/your_song"
 ```
 
 Separated stems will appear under `output/`.
@@ -69,7 +69,7 @@ Use a dev container for an interactive environment. Create `.devcontainer/devcon
 ```json
 {
   "name": "Demucs GPU Devcontainer",
-  "image": "mertokbay/demucs-gpu:latest",
+  "image": "mimbos/demucs-gpu:latest",
   "runArgs": ["--gpus=all"],
   "workspaceFolder": "/workspace",
   "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
@@ -143,6 +143,6 @@ README.md
 
 ## Credits
 
-- Demucs by Facebook Research: https://github.com/facebookresearch/demucs
+- Demucs by Facebook Research: https://github.com/facebookresearch/demucs](https://github.com/adefossez/demucs
 
 ````
